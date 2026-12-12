@@ -1,0 +1,28 @@
+name: pennywise
+description: PennyWise - personal expenses tracker with a local SQLite database and animated UI.
+publish_to: 'none'
+version: 1.2.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  cryptography: ^2.9.0
+  cryptography_flutter: ^2.3.4
+  flutter_local_notifications: 23.0.4
+  flutter_timezone: 5.1.1
+  timezone: 0.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  sqflite_common_ffi: ^2.4.8
+
+flutter:
+  uses-material-design: true
