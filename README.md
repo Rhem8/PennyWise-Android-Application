@@ -26,12 +26,12 @@ flutter run
 
 ## Build an Android APK
 
-```shell
-flutter build apk --release
+```powershell
+.\build_apk.cmd
 ```
 
-The APK will be written to
-`build/app/outputs/flutter-apk/app-release.apk`.
+The release APK will be written to
+`build/app/outputs/flutter-apk/PennyWise.apk`.
 
 The generated Android application ID is `com.example.pennywise`. Replace the
 placeholder with an ID owned by your app before publishing it.
